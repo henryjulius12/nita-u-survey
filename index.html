@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Uganda National IT Skills Assessment 2026 respondent survey by NITA-U.">
+  <title>Uganda National IT Skills Assessment 2026 | NITA-U</title>
+  <link rel="stylesheet" href="survey.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="authority-brand" href="index.html" aria-label="NITA-U home">
+        <img src="uganda-coat-of-arms.png" alt="Uganda coat of arms" style="max-width:80px">
+        <span>
+          <strong>National Information Technology Authority — Uganda</strong>
+          <small>NITA-U • Digital skills for national transformation</small>
+        </span>
+      </a>
+      <span class="assessment-label">2026 ASSESSMENT</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="survey-banner" aria-labelledby="banner-title">
+      <img class="survey-banner-image" src="survey-banner.jpg" alt="Ugandan IT professionals collaborating in a modern training lab">
+      <div class="banner-overlay"></div>
+      <div class="banner-content">
+        <p class="eyebrow">NITA-U national survey</p>
+        <h1 id="banner-title">Uganda National IT Skills Assessment 2026</h1>
+        <p>Your experience helps shape the digital skills agenda for Uganda.</p>
+      </div>
+    </section>
+
+    <section class="progress-section" aria-label="Survey progress">
+      <ol class="progress-steps">
+        <li class="progress-step current" aria-current="step">
+          <span class="step-number">1</span>
+          <span><small>Step 1</small><strong>Respondent Details</strong></span>
+        </li>
+        <li class="progress-step">
+          <span class="step-number">2</span>
+          <span><small>Step 2</small><strong>Skills Assessment</strong></span>
+        </li>
+        <li class="progress-step">
+          <span class="step-number">3</span>
+          <span><small>Step 3</small><strong>Submit</strong></span>
+        </li>
+      </ol>
+    </section>
+
+    <section class="form-section" aria-labelledby="details-title">
+      <div class="form-intro">
+        <p class="eyebrow">Let’s begin</p>
+        <h2 id="details-title">Respondent Details</h2>
+        <p>Please provide accurate information. Your responses will support a clearer picture of Uganda’s current IT skills landscape.</p>
+      </div>
+
+      <form class="survey-form" action="#" method="post">
+        <fieldset>
+          <legend>Respondent Details</legend>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="title">Title</label>
+              <select id="title" name="title">
+                <option value="">Select title</option>
+                <option value="mr">Mr</option>
+                <option value="mrs">Mrs</option>
+                <option value="ms">Ms</option>
+                <option value="dr">Dr</option>
+              </select>
+            </div>
+
+            <div class="form-group form-group-wide">
+              <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+              <input id="full-name" name="full-name" type="text" minlength="4" required autocomplete="name" placeholder="Enter your full name">
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email <span aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" pattern="\+256[0-9]{9}" placeholder="+256700000000" aria-describedby="phone-help">
+              <small id="phone-help" class="field-help">Format: +256 followed by 9 digits.</small>
+            </div>
+
+            <div class="form-group">
+              <label for="date-of-birth">Date of Birth</label>
+              <input id="date-of-birth" name="date-of-birth" type="date">
+            </div>
+
+            <div class="form-group">
+              <label for="region">Region</label>
+              <select id="region" name="region">
+                <option value="">Select region</option>
+                <option value="central">Central</option>
+                <option value="eastern">Eastern</option>
+                <option value="northern">Northern</option>
+                <option value="western">Western</option>
+              </select>
+            </div>
+
+            <div class="form-group form-group-wide">
+              <span class="field-label">Gender</span>
+              <div class="choice-row">
+                <label class="choice"><input type="radio" name="gender" value="male"> <span>Male</span></label>
+                <label class="choice"><input type="radio" name="gender" value="female"> <span>Female</span></label>
+                <label class="choice"><input type="radio" name="gender" value="prefer-not-to-say"> <span>Prefer not to say</span></label>
+              </div>
+            </div>
+
+            <div class="form-group form-group-wide">
+              <span class="field-label">Respondent Category</span>
+              <div class="choice-row">
+                <label class="choice"><input type="radio" name="respondent-category" value="ict-professional"> <span>ICT Professional</span></label>
+                <label class="choice"><input type="radio" name="respondent-category" value="government-officer"> <span>Government Officer</span></label>
+                <label class="choice"><input type="radio" name="respondent-category" value="student"> <span>Student</span></label>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+        <div class="form-actions">
+          <p><span aria-hidden="true">*</span> Required fields</p>
+          <button type="submit">Continue to Skills Assessment <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>NITA-U</strong> • Uganda National IT Skills Assessment 2026</p>
+    <p>For assistance with this survey, contact the NITA-U assessment team.</p>
+  </footer>
+</body>
+</html>
